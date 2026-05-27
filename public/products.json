@@ -1,5 +1,4 @@
 
-
 [
   {
     "id": 1,
@@ -84,5 +83,13 @@
     "dec": "Leverage the limitless power of AI in any Notion page. Write faster, think bigger, and augment creativity. Like...",
     "img": "../src/asset/12.png",
     "buttonText": "PAID"
+  },
+  {
+    "id": 13,
+    "name": "LandscapioAI",
+    "dec": "AI landscape design generator that transforms yard photos into realistic garden and outdoor space concepts.",
+    "img": "../src/asset/9.png",
+    "buttonText": "VISIT",
+    "url": "https://www.landscapioai.com/"
   }
 ]

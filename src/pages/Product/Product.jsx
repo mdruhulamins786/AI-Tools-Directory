@@ -4,7 +4,7 @@ import save from "../../asset/save.png";
 import edit from "../../asset/edit.png";
 
 const Product = ({ product }) => {
-  const { name, dec, img, buttonText } = product;
+  const { name, dec, img, buttonText, url } = product;
 
   return (
     <>
@@ -18,9 +18,20 @@ const Product = ({ product }) => {
           <p>{dec}</p>
           <div className="flex items-center justify-between mt-3">
             <div>
-              <button className="bg-[#E3E4F5] uppercase duration-300 font-semibold hover:bg-[#b8b9db] px-4 py-1 rounded-full text-[#1A22EF]">
-                {buttonText}
-              </button>
+              {url ? (
+                <a
+                  href={url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block bg-[#E3E4F5] uppercase duration-300 font-semibold hover:bg-[#b8b9db] px-4 py-1 rounded-full text-[#1A22EF]"
+                >
+                  {buttonText}
+                </a>
+              ) : (
+                <button className="bg-[#E3E4F5] uppercase duration-300 font-semibold hover:bg-[#b8b9db] px-4 py-1 rounded-full text-[#1A22EF]">
+                  {buttonText}
+                </button>
+              )}
             </div>
             <div>
               <div className="card-actions justify-end">
