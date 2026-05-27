@@ -96,4 +96,12 @@ export const data = [
     img: img_12,
     buttonText: "PAID",
   },
+  {
+    id: 13,
+    name: "LandscapioAI",
+    dec: "AI landscape design generator that transforms yard photos into realistic garden and outdoor space concepts.",
+    img: img_9,
+    buttonText: "VISIT",
+    url: "https://www.landscapioai.com/",
+  },
 ];
